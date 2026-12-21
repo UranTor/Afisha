@@ -698,9 +698,7 @@ def run_all_parsers():
         results = []
 
         if "gokaliningrad.com" in url:
-            print("GoKaliningrad in pause")
-            continue
-            # results = parse_gokaliningrad()
+            results = parse_gokaliningrad()
         elif "afisha.ru" in url:
             results = parse_afisha_kaliningrad()
         elif "yandex.ru" in url:
